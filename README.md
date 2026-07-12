@@ -1,5 +1,7 @@
 # Industrial IoT Roadmap
 
+[![CI](https://github.com/joaocgduarte/iiot-learning/actions/workflows/ci.yml/badge.svg)](https://github.com/joaocgduarte/iiot-learning/actions/workflows/ci.yml)
+
 **A 40-week, project-driven curriculum for experienced backend engineers transitioning into Industrial IoT Software Engineering.**
 
 This repository is both a study plan and a living portfolio. It is the record of one engineer — an ~8-year backend engineer working in Go, distributed systems, and Kafka — building the specific knowledge and one production-quality platform needed to credibly apply for Industrial IoT Software Engineer roles.
@@ -144,7 +146,7 @@ Update this table as phases are completed. This is the fastest way for you — o
 
 | Phase | Title | Weeks | Status | Portfolio Milestone |
 |-------|----------------------------------|--------|-------------|--------------------------------------------------|
-| 00 | Setup & Foundations | 1–2 | ⬜ Not started | Repo scaffolding, tooling, Docker Compose skeleton |
+| 00 | Setup & Foundations | 1–2 | ✅ Complete | Repo scaffolding, tooling, Docker Compose skeleton |
 | 01 | Industrial Fundamentals | 3–6 | ⬜ Not started | Domain vocabulary, virtual sensor simulator |
 | 02 | Industrial Networking | 7–9 | ⬜ Not started | Network topology for the platform |
 | 03 | MQTT | 10–14 | ⬜ Not started | MQTT broker + Go publisher/subscriber services |

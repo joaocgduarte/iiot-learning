@@ -1,0 +1,3 @@
+/projects/platform/.data
+/projects/platform/bin/*
+!/projects/platform/bin/.gitkeep
