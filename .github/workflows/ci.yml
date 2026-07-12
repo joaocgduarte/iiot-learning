@@ -1,0 +1,45 @@
+name: CI
+
+# Extending this workflow:
+# - New services just need a cmd/<name> directory in projects/platform;
+#   the Makefile picks them up automatically, no changes needed here.
+# - New Go modules elsewhere under ./projects get their own job below,
+#   copying the "platform" job and pointing `working-directory` at it.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "projects/platform/**"
+      - ".github/workflows/ci.yml"
+  pull_request:
+    paths:
+      - "projects/platform/**"
+      - ".github/workflows/ci.yml"
+  workflow_dispatch:
+
+jobs:
+  platform:
+    name: platform
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/platform
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: projects/platform/go.mod
+
+      - name: Vet
+        run: make vet
+
+      - name: Test
+        run: make test-race
+
+      - name: Build
+        run: make build
