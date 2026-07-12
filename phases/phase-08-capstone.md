@@ -165,6 +165,25 @@ The difference between "a project I built" and "a project I'd stand behind in pr
 
 ---
 
+## Study Priority
+
+**Essentials (unlocks exercises 1–5 and the mini project)**
+- GitHub Actions docs — matrix builds, service containers; needed for exercises 1–2 (CI extension + smoke test)
+- `govulncheck` documentation (go.dev) — needed for exercise 3
+- Mosquitto ACL file documentation — needed for exercise 4
+- `prometheus/client_golang` documentation — needed for exercise 5
+- NIST SP 800-82 — §5 (Recommended Practices), revisited with the full platform now in mind — directly informs `SECURITY.md`
+
+**Good to Know**
+- Prometheus official "Getting Started" guide/video
+- "How to Prepare for a Systems Design Interview"-style posts, applied to your own project — useful for the Week 40 narrative rehearsal (exercise 6)
+
+**Totally Optional**
+- "The Twelve-Factor App" (12factor.net) — final revisit against the finished platform
+- General "how to talk about your projects in interviews" resources
+
+---
+
 ## Tools
 
 | Tool | Why | When Used |

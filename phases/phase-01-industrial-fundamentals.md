@@ -156,6 +156,27 @@ This phase is also the deepest "why" you'll get in the entire roadmap — later 
 
 ---
 
+## Study Priority
+
+Essentials unblock the hands-on exercises and let you start the `sensor-simulator` build immediately. Good to Know fills in full understanding and interview readiness. Optional is supplementary — skip freely under time pressure.
+
+**Essentials (~45 min total — unlocks exercises 1–2 and the simulator build)**
+- RealPars — "What is a Control Loop?"
+- RealPars — "Sensors Explained"
+- RealPars — "The Purdue Model Explained"
+
+**Good to Know (needed for full Definition of Done / interview readiness)**
+- *Industrial Automation: Hands On* (Lamb) — Ch. 1–4
+- NIST SP 800-82 — §2 (Overview), §2.2 (IT/ICS differences) — unlocks exercise 3 (IT/OT comparison table)
+- Inductive Automation blog — "What is a Historian?"
+
+**Totally Optional**
+- ISA (isa.org) overview pages on ISA-95 / Purdue Model, or the ISA-95 Wikipedia summary as a faster substitute
+- Coursera — "Industry 4.0 and Industrial IoT" (audit)
+- A vendor-neutral "digital twin vs. simulation" explainer video
+
+---
+
 ## Tools
 
 | Tool | Why | When Used |

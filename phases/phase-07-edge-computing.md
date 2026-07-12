@@ -157,6 +157,26 @@ Deploying to a real Raspberry Pi (not just a "works on my laptop" Docker Compose
 
 ---
 
+## Study Priority
+
+**Essentials (unlocks exercises 1–6 and the core mini project)**
+- *Designing Data-Intensive Applications* (Kleppmann) — reread Ch. 8 (Trouble with Distributed Systems) through an edge lens; directly informs the buffer design (exercise 1, 3)
+- Raspberry Pi OS documentation — needed for exercise 4 (flashing + SSH)
+- Docker docs — multi-platform builds (`buildx`) — needed for exercise 5 (multi-arch images)
+- Official Raspberry Pi OS setup video
+
+**Good to Know**
+- Any reputable "Docker on Raspberry Pi" walkthrough — practical ARM-specific gotchas
+- "Store-and-Forward Pattern for IoT Edge Devices"-style blog posts
+
+**Totally Optional**
+- AWS IoT Core / Azure IoT Hub free-tier docs (only if attempting the cloud-bridge stretch exercise 8)
+- Real sensor wiring guides, e.g. DHT22 over GPIO (only if attempting the real-hardware stretch exercise 7)
+- Kleppmann, Ch. 9 (Consistency and Consensus) — deeper reading on replay/buffering guarantees
+- IoT edge architecture pattern papers from a major cloud provider's docs
+
+---
+
 ## Tools
 
 | Tool | Why | When Used |

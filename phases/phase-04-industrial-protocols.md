@@ -183,6 +183,27 @@ This is also the phase where your existing distributed-systems instincts transfe
 
 ---
 
+## Study Priority
+
+**Essentials (unlocks exercises 1–6 and both Go clients)**
+- RealPars — "What is Modbus?" and "What is OPC UA?"
+- Modbus.org — "MODBUS Application Protocol Specification v1.1b3" — §4 (data model) and §6 (function codes) only; short and directly needed for exercises 1–3
+- OPC Foundation — OPC UA Part 3 (Address Space Model) — overview sections only; needed for exercises 4–5 (UaExpert)
+- `goburrow/modbus` (or `grid-x/modbus`) GoDoc/README — needed for exercise 2 / `modbus-client`
+- `gopcua/opcua` GoDoc/README — needed for exercise 6 / `opcua-client`
+
+**Good to Know**
+- *Industrial Automation: Hands On* (Lamb) — Modbus chapter
+- *OPC Unified Architecture* (Mahnke, Leitner, Damm) — Ch. 1–3 (skim), subscriptions and security chapters (conceptual level)
+- Prosys OPC UA tutorial videos — setup, browsing, subscription demos
+- A vendor-neutral "Modbus vs OPC UA" blog comparison — useful for the exercise 7 write-up
+
+**Totally Optional**
+- OPC UA Part 4 (Services) — full read
+- Modbus.org FAQ page — real-world quirks and vendor inconsistencies
+
+---
+
 ## Tools
 
 | Tool | Why | When Used |

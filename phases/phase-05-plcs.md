@@ -160,6 +160,26 @@ Importantly: this roadmap explicitly does **not** turn you into a PLC programmer
 
 ---
 
+## Study Priority
+
+**Essentials (unlocks all 6 hands-on exercises and the mini project)**
+- RealPars — "What is a PLC?" and "The PLC Scan Cycle Explained"
+- RealPars — "Ladder Logic Basics"
+- RealPars — "Timers and Counters in Ladder Logic"
+- RealPars — "PLC vs PAC vs RTU" (or equivalent comparison content) — needed for exercise 6
+- OpenPLC documentation — getting started guide; needed to actually run exercises 2–4
+
+**Good to Know**
+- *Programmable Logic Controllers* (Petruzella) — Ch. 1–6
+- OpenPLC Editor documentation — supported instruction set
+- OpenPLC official tutorial videos
+
+**Totally Optional**
+- IEC 61131-3 overview articles (summary only — full standard is paywalled)
+- "Ladder Logic 101"-style blog posts
+
+---
+
 ## Tools
 
 | Tool | Why | When Used |

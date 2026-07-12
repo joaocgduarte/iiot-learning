@@ -137,6 +137,24 @@ Industrial IoT Software Engineers are frequently the people who have to explain 
 
 ---
 
+## Study Priority
+
+**Essentials (unlocks exercises 2–5 and the mini project)**
+- RealPars — "Industrial Networking Basics"
+- NIST SP 800-82 — §5.4 (Network Architecture) — informs the zone diagram (exercise 2)
+- A well-regarded blog explainer on "IEC 62443 zones and conduits" — needed directly for exercise 3
+- [Docker networking docs](https://docs.docker.com/network/) — needed directly for exercises 4–5 and the Compose network segmentation mini project
+
+**Good to Know**
+- *Industrial Automation: Hands On* (Lamb) — networking chapter
+- Wireshark User's Guide — Ch. 4 (Capturing Live Network Data) — helps exercise 1 go smoothly
+
+**Totally Optional**
+- An ICS-security-conference talk on OT/IT segmentation (e.g., S4 conference recordings)
+- NIST SP 800-82, §5 in full
+
+---
+
 ## Tools
 
 | Tool | Why | When Used |

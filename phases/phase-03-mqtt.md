@@ -171,6 +171,26 @@ Sparkplug B specifically matters because it's the closest thing the industrial M
 
 ---
 
+## Study Priority
+
+**Essentials (covers weeks 10–14's core exercises and the mini project)**
+- *MQTT Essentials* (HiveMQ, free online book) — all chapters; the single best structured reference for this whole phase
+- `eclipse/paho.mqtt.golang` GoDoc/README — needed for every Go exercise (5–6) and the publisher/subscriber build
+- Eclipse Mosquitto TLS configuration docs — needed directly for exercise 6 and Week 14
+- HiveMQ or Cirrus Link — "Introduction to Sparkplug B" — needed for the Sparkplug-inspired topic naming deliverable
+
+**Good to Know**
+- [MQTT.org — MQTT v5.0 specification](https://mqtt.org/mqtt-specification/) — intro, topic, QoS, session sections; worth being able to navigate directly
+- HiveMQ blog — "MQTT vs. Kafka" — directly useful given your Kafka background, clarifies where your existing instincts transfer and where they don't
+- Eclipse Sparkplug specification — overview + topic namespace sections
+
+**Totally Optional**
+- MQTT v5.0 spec, full read
+- HiveMQ blog — "Shared Subscriptions"
+- Sparkplug B full protobuf payload schema (only if pursuing full compliance as a stretch goal)
+
+---
+
 ## Tools
 
 | Tool | Why | When Used |

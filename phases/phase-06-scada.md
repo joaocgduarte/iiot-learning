@@ -167,6 +167,27 @@ This phase also produces the most visually impressive portfolio artifact so far 
 | [grafana/grafana](https://github.com/grafana/grafana) | Reference for advanced panel/provisioning configuration if needed beyond the docs |
 | [timescale/timescaledb](https://github.com/timescale/timescaledb) | Postgres extension used in the optional hypertable stretch exercise — ships as a drop-in Docker image (`timescale/timescaledb`) so it's a config change, not a rewrite |
 
+---
+
+## Study Priority
+
+**Essentials (unlocks exercises 1–7 and the core mini project)**
+- RealPars — "What is SCADA?"
+- PostgreSQL docs — indexing and partitioning basics; needed for exercise 1 (schema design)
+- `jackc/pgx` GoDoc — needed for exercises 2–4 (`backend-api` ingestion + REST endpoints)
+- Grafana documentation — PostgreSQL data source, alerting basics; needed for exercise 5
+- RealPars — "What is Alarm Management?" — needed for exercise 6
+
+**Good to Know**
+- *Industrial Automation: Hands On* (Lamb) — SCADA chapter
+- "High Performance HMI" / ISA-101-aligned explainer articles — needed for exercise 7 (dashboard redesign)
+- Grafana Labs free "Grafana Fundamentals" course — structured alternative/supplement to the docs
+
+**Totally Optional**
+- TimescaleDB docs (only if attempting the stretch exercise 8)
+- Regional SCADA/HMI tool exposure — CODESYS, Siemens WinCC/TIA Portal, or Ignition (pick one based on target market, stretch exercise 9)
+- `grafana/grafana` repo — advanced panel/provisioning reference beyond the docs
+
 **Regional SCADA/HMI Exposure (stretch, pick one based on target market)**
 | Resource | Why Useful |
 |----------|-----------|
